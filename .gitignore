@@ -1,0 +1,16 @@
+# Protect local MySQL credentials
+database/db.properties
+
+# Compiled Java bytecode
+out/
+
+# Generated runtime receipts and logs
+output/
+
+# External JDBC driver JAR (users place their own copy here)
+lib/*.jar
+
+# OS / temporary files
+*.log
+.DS_Store
+Thumbs.db
